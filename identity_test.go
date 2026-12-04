@@ -8,8 +8,8 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/hanzoai/namespace"
-	sqlitedrv "github.com/hanzoai/sqlite"
+	"hanzo.ai/namespace"
+	sqlitedrv "hanzo.ai/sqlite"
 )
 
 // The identity a sidecar's key was derived under, pinned as literal bytes.

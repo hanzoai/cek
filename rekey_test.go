@@ -4,7 +4,7 @@ import (
 	"os"
 	"testing"
 
-	sqlitedrv "github.com/hanzoai/sqlite"
+	sqlitedrv "hanzo.ai/sqlite"
 )
 
 func readSecret(t *testing.T, path string, key []byte) string {

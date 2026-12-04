@@ -10,7 +10,7 @@ import (
 	"io"
 	"os"
 
-	"github.com/hanzoai/namespace"
+	"hanzo.ai/namespace"
 	"golang.org/x/crypto/hkdf"
 )
 

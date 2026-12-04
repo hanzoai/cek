@@ -7,7 +7,7 @@ import (
 	"path/filepath"
 	"testing"
 
-	"github.com/hanzoai/namespace"
+	"hanzo.ai/namespace"
 )
 
 func mk(b byte) []byte { return bytes.Repeat([]byte{b}, KeyLen) }
