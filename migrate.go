@@ -17,8 +17,8 @@ import (
 	"syscall"
 	"time"
 
-	"github.com/hanzoai/namespace"
-	sqlitedrv "github.com/hanzoai/sqlite"
+	"hanzo.ai/namespace"
+	sqlitedrv "hanzo.ai/sqlite"
 )
 
 // hexKey renders a raw key in the x'…' form SQLCipher reads as key material

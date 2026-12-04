@@ -38,8 +38,8 @@ import (
 	"path/filepath"
 	"sync"
 
-	"github.com/hanzoai/namespace"
-	sqlitedrv "github.com/hanzoai/sqlite"
+	"hanzo.ai/namespace"
+	sqlitedrv "hanzo.ai/sqlite"
 	"golang.org/x/crypto/hkdf"
 )
 
