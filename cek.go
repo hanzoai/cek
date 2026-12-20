@@ -38,9 +38,9 @@ import (
 	"path/filepath"
 	"sync"
 
+	"golang.org/x/crypto/hkdf"
 	"hanzo.ai/namespace"
 	sqlitedrv "hanzo.ai/sqlite"
-	"golang.org/x/crypto/hkdf"
 )
 
 // KeyLen is the length of the master key and of every key derived from it.

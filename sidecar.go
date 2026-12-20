@@ -10,8 +10,8 @@ import (
 	"io"
 	"os"
 
-	"hanzo.ai/namespace"
 	"golang.org/x/crypto/hkdf"
+	"hanzo.ai/namespace"
 )
 
 // Reading a database whose key is beside it.
